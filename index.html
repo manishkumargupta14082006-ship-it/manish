@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FUTURE AI PREDICTOR</title>
+    <link rel="stylesheet" href="./style.css" class="style css">
+    
+
+</head>
+<body>
+    <h1>SELECT YOUR QUESTION</h1>
+    <button onclick="predict('love')" class="love">Who is my love ?</button>
+    <button onclick="predict('wife')" class="wife">Who is my future wife ?</button>
+    <button onclick="predict('gf')" class="gf">Who is my gf ?</button>
+    <button onclick="predict('earn')" class="earn">What is your earning</button>
+    <div id="result"></div>
+
+    
+
+</body>
+<script>
+    function predict(type){
+      let resultBox = document.getElementById("result");
+      
+      resultBox.innerText = "Analysing your past.... ";
+        setTimeout(() => {
+            let answer = "";
+            if (type ==="love"){
+                answer = "Shambhavi is your true love.";
+
+            }
+            else if (type ==="wife"){
+                answer = "Shambhavi is your future wife.";
+            }
+            else if(type ==="gf"){
+                answer = "Shambhavi is your gf.";
+                
+            }
+            else if(type ==="earn"){
+                answer = "Shambhavi is your earning.";
+            }
+            resultBox.innerText = answer;
+                setTimeout(() => {
+                setTimeout.innerText = "";
+                },3000);
+         },1500);
+      
+    }
+
+</script>
+</html>

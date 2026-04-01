@@ -1,0 +1,25 @@
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+    background-color: blueviolet;
+    color: rgb(213, 201, 225);
+    margin-top: 100px;
+}
+button {
+    padding: 12px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 50px;
+    background-color: rgb(215, 191, 237);
+    cursor: pointer;
+    font-size: 16px;
+    color: rgb(41, 13, 68);
+    /* font-weight: 8px; */
+    box-shadow: 2px 3px 4px 4px;
+
+}
+#result {
+    margin-top: 30px;
+    font-size: 24px;
+    font-weight: bold;
+}
